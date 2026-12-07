@@ -2,7 +2,7 @@
   "name": "puresnmp",
   "package": "puresnmp",
   "version": "1.0.0",
-  "title": "مكتبة puresnmp — مكتبة puresnmp للغة APL للغة APL",
+  "title": "مكتبة puresnmp للغة APL",
   "description": "مكتبة puresnmp للغة APL. كلمات عربية للغة APL تلف حزمة puresnmp.",
   "entry": "puresnmp_funcs.py",
   "license": "PSF-2.0",
