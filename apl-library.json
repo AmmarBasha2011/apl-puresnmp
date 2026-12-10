@@ -1,20 +1,20 @@
 {
-  "name": "puresnmp",
-  "package": "puresnmp",
-  "version": "1.0.0",
-  "title": "مكتبة puresnmp للغة APL",
-  "description": "مكتبة puresnmp للغة APL. كلمات عربية للغة APL تلف حزمة puresnmp.",
-  "entry": "puresnmp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "puresnmp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "puresnmp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-puresnmp"
+ "name": "puresnmp",
+ "package": "puresnmp",
+ "version": "1.0.0",
+ "title": "مكتبة puresnmp للغة APL",
+ "description": "إدارة أجهزة الشبكة عبر SNMP بأسماء عربية: الأنواع والاستعلام والترميز.",
+ "entry": "puresnmp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "puresnmp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "puresnmp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-puresnmp"
 }
